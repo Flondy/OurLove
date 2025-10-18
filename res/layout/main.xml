@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_height="match_parent"
+	android:layout_width="match_parent"
+	android:background="#FFFFFF">
+
+	<View
+		android:layout_height="80dp"
+		android:layout_width="match_parent"
+		android:layout_centerHorizontal="true"
+		android:background="#EE9F90"
+		android:id="@+id/mainView1"/>
+
+	<Button
+	    android:id="@+id/mainButton1"
+	    style="?android:attr/buttonStyleSmall"
+	    android:layout_width="48dp"
+	    android:layout_height="48dp"
+	    android:layout_alignParentRight="true"
+	    android:layout_marginRight="10dp"
+	    android:layout_marginTop="15dp"
+	    android:background="@drawable/settings" />
+
+	<Button
+	    android:id="@+id/mainButton2"
+	    style="?android:attr/buttonStyleSmall"
+	    android:layout_width="48dp"
+	    android:layout_height="48dp"
+	    android:layout_alignParentLeft="true"
+	    android:layout_marginLeft="10dp"
+	    android:layout_marginTop="15dp"
+	    android:background="@drawable/fd" />
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Wir sind zusammen seid :"
+		android:textAppearance="?android:attr/textAppearanceLarge"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/mainView1"
+		android:layout_marginTop="40dp"
+		android:layout_centerHorizontal="true"
+		android:id="@+id/mainTextView1"
+		android:textSize="25sp"
+		android:textColor="#FF2D1F"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Das sind :"
+		android:textAppearance="?android:attr/textAppearanceLarge"
+		android:layout_width="wrap_content"
+		android:layout_centerHorizontal="true"
+		android:layout_marginTop="80dp"
+		android:id="@+id/mainTextView3"
+		android:textSize="25sp"
+		android:textColor="#FF2D1F"
+		android:layout_below="@id/mainTextView1"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Medium Text"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/mainTextView3"
+		android:layout_centerHorizontal="true"
+		android:layout_marginTop="20dp"
+		android:id="@+id/jahre"
+		android:layout_alignParentLeft="true"
+		android:layout_marginLeft="100dp"
+		android:textColor="#000000"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Medium Text"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/jahre"
+		android:layout_centerHorizontal="true"
+		android:id="@+id/monate"
+		android:layout_alignParentLeft="true"
+		android:layout_marginLeft="100dp"
+		android:textColor="#000000"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Jahre"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/mainTextView3"
+		android:layout_marginTop="20dp"
+		android:id="@+id/mainTextView7"
+		android:layout_alignParentRight="true"
+		android:layout_marginRight="55dp"
+		android:textColor="#000000"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Monate"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/mainTextView7"
+		android:id="@+id/mainTextView9"
+		android:layout_alignParentRight="true"
+		android:layout_marginRight="55dp"
+		android:textColor="#000000"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Medium Text"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/monate"
+		android:layout_centerHorizontal="true"
+		android:id="@+id/wochen"
+		android:layout_alignParentLeft="true"
+		android:layout_marginLeft="100dp"
+		android:textColor="#000000"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Wochen"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/mainTextView9"
+		android:id="@+id/mainTextView11"
+		android:layout_alignParentRight="true"
+		android:layout_marginRight="55dp"
+		android:textColor="#000000"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Medium Text"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/wochen"
+		android:layout_centerHorizontal="true"
+		android:id="@+id/tage"
+		android:layout_alignParentLeft="true"
+		android:layout_marginLeft="100dp"
+		android:textColor="#000000"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Tage"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/mainTextView11"
+		android:layout_alignParentRight="true"
+		android:id="@+id/mainTextView15"
+		android:layout_marginRight="55dp"
+		android:textColor="#000000"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Medium Text"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/tage"
+		android:layout_centerHorizontal="true"
+		android:id="@+id/minuten"
+		android:layout_alignParentLeft="true"
+		android:layout_marginLeft="100dp"
+		android:textColor="#000000"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Unser Jubiläumstag :"
+		android:textAppearance="?android:attr/textAppearanceLarge"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/minuten"
+		android:layout_centerHorizontal="true"
+		android:layout_marginTop="80dp"
+		android:textSize="25sp"
+		android:id="@+id/mainTextView5"
+		android:textColor="#FF2D1F"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Medium Text"
+		android:textAppearance="?android:attr/textAppearanceLarge"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/mainTextView5"
+		android:layout_centerHorizontal="true"
+		android:layout_marginTop="10dp"
+		android:id="@+id/jubi"
+		android:textColor="#000000"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Large Text"
+		android:textAppearance="?android:attr/textAppearanceLarge"
+		android:layout_width="wrap_content"
+		android:layout_centerHorizontal="true"
+		android:id="@+id/seit"
+		android:layout_below="@id/mainTextView1"
+		android:layout_marginTop="10dp"
+		android:textColor="#000000"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Minuten"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/mainTextView15"
+		android:id="@+id/mainTextView17"
+		android:layout_alignParentRight="true"
+		android:layout_marginRight="55dp"
+		android:textColor="#000000"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Medium Text"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/minuten"
+		android:layout_centerHorizontal="true"
+		android:id="@+id/sekunden"
+		android:layout_alignParentLeft="true"
+		android:layout_marginLeft="100dp"
+		android:textColor="#000000"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Sekunden"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_width="wrap_content"
+		android:layout_below="@id/mainTextView17"
+		android:layout_alignParentRight="true"
+		android:layout_marginRight="55dp"
+		android:textColor="#000000"/>
+
+	<TextView
+		android:layout_height="wrap_content"
+		android:text="Large Text"
+		android:textAppearance="?android:attr/textAppearanceLarge"
+		android:layout_width="wrap_content"
+		android:layout_centerHorizontal="true"
+		android:id="@+id/name"
+		android:textSize="35sp"
+		android:textColor="#FFFFFF"
+		android:layout_marginTop="15dp"/>
+
+	<Button
+	    android:id="@+id/settingssel"
+	    android:layout_width="48dp"
+	    android:layout_height="48dp"
+	    android:layout_alignParentRight="true"
+	    android:layout_marginRight="10dp"
+	    android:layout_marginTop="15dp"
+	    android:background="@drawable/showklick_selector"
+	    android:onClick="settings" />
+
+	<Button
+	    android:id="@+id/fdsel"
+	    android:layout_width="48dp"
+	    android:layout_height="48dp"
+	    android:layout_alignParentLeft="true"
+	    android:layout_marginLeft="10dp"
+	    android:layout_marginTop="15dp"
+	    android:background="@drawable/showklick_selector"
+	    android:onClick="fd" />
+
+</RelativeLayout>
+
